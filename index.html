@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ponowny odbiór mieszkania – checklista usterek</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#1d2330;--muted:#6b7280;--line:#e3e6ec;--hi:#b91c1c;--mid:#b45309;--lo:#1d4ed8;--ok:#15803d}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header{background:#1d2330;color:#fff;padding:28px 20px 22px}
+header h1{margin:0 0 6px;font-size:1.6rem}
+header p{margin:2px 0;opacity:.85}
+.sticky{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.sticky-inner{max-width:960px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.bar{flex:1;min-width:180px;height:12px;background:#e5e7eb;border-radius:999px;overflow:hidden}
+.bar span{display:block;height:100%;width:0;background:var(--ok);transition:width .2s}
+#count{font-weight:600;min-width:110px}
+nav a{margin-right:10px;font-size:.9rem;color:var(--lo);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+main{max-width:960px;margin:0 auto;padding:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:20px}
+h2{margin:0 0 10px;font-size:1.25rem}
+h3{margin:18px 0 8px;font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+ul.defects{padding-left:20px;margin:0}
+ul.defects li{margin:4px 0}
+.fix{display:flex;gap:10px;align-items:flex-start;padding:7px 4px;border-bottom:1px dashed var(--line)}
+.fix:last-child{border-bottom:0}
+.fix input{margin-top:5px;width:18px;height:18px;flex:0 0 auto}
+.fix input:checked + span{text-decoration:line-through;color:var(--muted)}
+.note{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:10px 14px;margin-top:12px;font-size:.92rem}
+.done-note{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:8px;padding:10px 14px;font-size:.92rem}
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+figure{margin:0;position:relative;height:150px;border:2px dashed #cbd5e1;border-radius:8px;overflow:hidden;background:#f8fafc}
+figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:.8rem;padding:6px}
+.ph code{font-size:.72rem;word-break:break-all}
+
+.btn{display:inline-block;align-self:flex-start;padding:6px 12px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;cursor:pointer;font-size:.9rem}
+.btn input{display:none}
+
+
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:#f8fafc}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;color:#fff;font-size:.8rem;font-weight:600}
+.p-hi{background:var(--hi)}.p-mid{background:var(--mid)}.p-lo{background:var(--lo)}
+.reset{margin-top:10px;background:#fff;border:1px solid #cbd5e1;border-radius:8px;padding:6px 12px;cursor:pointer}
+.foot{color:var(--muted);font-size:.85rem;margin:30px 0}
+ol li,ul.plain li{margin:6px 0}
+
+:root{--bg:#f4f3ee;--ink:#203d35;--muted:#66766d;--line:#dde3da;--ok:#326b50;--lo:#326b50}html{scroll-behavior:smooth;scroll-padding-top:150px}header{background:#203d35;padding:40px max(22px,calc((100vw - 880px)/2));border-radius:0 0 32px 32px}header:before{content:'DOM / PONOWNA WERYFIKACJA';font-size:11px;letter-spacing:3px;color:#c7ddb2;display:block;margin-bottom:20px}header h1{font-size:clamp(27px,6vw,42px);line-height:1.15;max-width:640px;letter-spacing:-1px;margin-bottom:18px}header p{font-size:12px;max-width:600px}.sticky{background:#f4f3eeed;backdrop-filter:blur(16px);border:0}.sticky-inner{max-width:920px;padding:14px 20px;gap:12px}#count{font-size:14px}.bar{height:7px;min-width:60px;background:#dce3d7}.bar span{background:#759f57}.reset{margin:0;font-size:11px;background:transparent;padding:9px}nav{width:100%;flex-wrap:nowrap;overflow:auto;padding-bottom:5px}nav a{white-space:nowrap;background:white;border:1px solid var(--line);border-radius:30px;padding:10px 14px;font-size:12px;margin:0}main{max-width:920px;padding:12px 20px 70px}.card{padding:24px;border:0;border-radius:22px;box-shadow:0 3px 20px #203d3505;margin-bottom:20px}h2{font-size:23px;letter-spacing:-.7px}h3{font-size:10px;letter-spacing:1.7px;margin:24px 0 12px}.defects{font-size:14px;color:#526259;line-height:1.65}.fix{padding:16px 12px;margin:7px 0;border:1px solid var(--line)!important;border-radius:12px;align-items:center;font-size:15px;cursor:pointer;min-height:58px}.fix:has(input:checked){background:#edf4e7;border-color:#b7cea5!important}.fix input{width:24px;height:24px;margin:0;accent-color:#326b50}.fix input:checked+span{text-decoration:none;color:#526c47}.photos{display:flex;overflow:auto;gap:10px;scroll-snap-type:x mandatory;padding-bottom:8px}.photos figure{flex:0 0 150px;height:175px;border:0;border-radius:12px;scroll-snap-align:start}.photos img{cursor:zoom-in}.btn{min-height:44px;padding:11px;font-size:12px}.room-progress{font-size:12px;color:var(--muted);margin:0 0 18px}.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tools button{background:white;border:1px solid var(--line);padding:12px 18px;border-radius:30px;color:var(--ink);font:inherit;font-size:13px}.tools button[aria-pressed=true]{background:var(--ink);color:white}button,a,input,:focus-visible{outline:3px solid #a1bd79;outline-offset:3px}.only-open .fix:has(input:checked){display:none}dialog{border:0;border-radius:18px;padding:12px;max-width:95vw;background:#203d35;color:white}dialog::backdrop{background:#10231ee8}dialog img{max-width:88vw;max-height:75vh;object-fit:contain}dialog button{display:block;margin:0 0 10px auto;padding:10px 18px;border:0;border-radius:20px}#save-info{font-size:12px;color:var(--muted)}@media(max-width:480px){main{padding:10px 12px 60px}.card{padding:20px 16px}.sticky-inner{padding:12px}.reset{font-size:10px;padding:7px}header{padding:32px 22px}.fix{font-size:14px}.bar{min-width:45px}h2{font-size:21px}}@media print{.sticky,.tools,dialog{display:none}.card{break-inside:avoid}.only-open .fix:has(input:checked){display:flex}header{background:white;color:black}.photos{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Ponowny odbiór mieszkania – checklista usterek</h1>
+  <p>Odbiór techniczny: 07.12.2026 r. (w obecności specjalisty i przedstawiciela dewelopera)</p>
+  <p>Notatka robocza. Nie zastępuje oficjalnego protokołu odbioru.</p>
+</header>
+
+<div class="sticky">
+  <div class="sticky-inner">
+    <div id="count">0 / 0 napraw</div>
+    <div class="bar"><span id="bar"></span></div>
+    <button class="reset" id="reset" type="button">Wyczyść zaznaczenia</button>
+    <nav>
+      <a href="#korytarz">Pokoje</a>
+    </nav>
+  </div>
+</div>
+
+<main>
+
+  <div class="tools"><button id="filter" aria-pressed="false">Tylko do sprawdzenia</button><button id="export">Pobierz raport</button></div><p id="save-info" role="status">Postęp zapisuje się na tym urządzeniu.</p><div id="rooms"></div>
+
+
+
+  <p class="foot">Stan zaznaczeń jest zapisywany w przeglądarce (localStorage) na tym urządzeniu. Nie jest współdzielony między osobami.</p>
+</main>
+
+<dialog id="photo-dialog"><button id="close-photo">Zamknij ✕</button><img alt="Zdjęcie usterki"></dialog><script>
+const ROOMS = [
+ {slug:'korytarz', name:'1. Korytarz', defects:[{g:null, i:[
+   'Niespasowana obudowa rozdzielnicy elektrycznej z ramką w dolnej części. Próba dociśnięcia nie przyniosła rezultatu.',
+   'Niespasowana obudowa skrzynki teletechnicznej: z jednej strony przylega, z drugiej odstaje.',
+   'Nieprawidłowe wypoziomowanie skrzynki teletechnicznej.',
+   'Liczne zabrudzenia skrzynki teletechnicznej farbą, w tym zacieki na drzwiczkach i obudowie.',
+   'Pozostałości gipsu lub farby na posadzce, w tym grube placki do usunięcia.',
+   // Uwaga: ta wada dotyczy WC (puszki włączników), a nie korytarza. Zdjęcie 04 pokazuje niszę przy wejściu do WC. Wcześniej była też osobno w sekcji 4. WC, usunięto jako duplikat.
+   'Puszki elektryczne włączników zamontowane jedna nad drugą bez zachowania pionu. Może wpłynąć na estetykę montażu osprzętu smart home.'
+ ]}],
+  fixes:['Spasowanie rozdzielnicy elektrycznej','Spasowanie skrzynki teletechnicznej','Wypoziomowanie skrzynki teletechnicznej','Oczyszczenie skrzynki teletechnicznej','Usunięcie pozostałości gipsu i farby','Ustawienie włączników w pionie']},
+
+ {slug:'kuchnia', name:'2. Kuchnia', defects:[{g:null, i:[
+   'Pozostałości gipsu lub farby na posadzce, w tym grube placki do usunięcia przed ułożeniem podłogi.',
+   'Okno skrzypi.'
+ ]}],
+  fixes:['Oczyszczenie posadzki','Regulacja okna i eliminacja skrzypienia']},
+
+ {slug:'salon', name:'3. Salon', defects:[{g:null, i:[
+   'Zestaw gniazdek elektrycznych zamontowany bez zachowania poziomu. Do skorygowania ustawienie puszek lub osprzętu, tak by ramka była pozioma.',
+   'Parapety brudne.',
+   'Drzwi główne się zacinały.',
+   'Szyba porysowana.',
+   'Pęknięcie nad oknem.',
+   'Plastik uszkodzony w drzwiach.',
+   'Parapet w salonie porysowany.',
+   'Uszczelka odstaje w oknie na dole.'
+ ]}],
+  fixes:['Wypoziomowanie zestawu gniazdek','Oczyszczenie parapetów','Regulacja drzwi głównych','Wymiana lub naprawa szyby','Naprawa pęknięcia nad oknem','Naprawa plastiku w drzwiach','Naprawa zarysowanego parapetu w salonie','Dokończenie mocowania uszczelki okna']},
+
+ // Uwaga: brak osobnych usterek w WC. Puszki włączników (wada dotyczy WC) są opisane w sekcji 1. Korytarz.
+ {slug:'wc', name:'4. WC', defects:[], fixes:[]},
+
+ {slug:'lazienka', name:'5. Łazienka i wilgotność posadzek', noPhotos:true, defects:[{g:null, i:[
+   'Wskazanie miernika wilgotności posadzki w łazience: 7.'
+ ]}],
+  fixes:['Weryfikacja wilgotności posadzek']},
+
+ {slug:'sypialnia-1', name:'6. Sypialnia przy łazience', defects:[{g:null, i:[
+   'Usunięcie folii ochronnej.',
+   'Brudny parapet.',
+   'Folia na oknie u góry.'
+ ]}],
+  fixes:['Usunięcie folii ochronnej','Oczyszczenie parapetu','Usunięcie folii na górze okna']},
+
+ {slug:'sypialnia-2', name:'7. Sypialnia przy balkonie', defects:[{g:null, i:[
+   'Brudny parapet.',
+   'Odkształcona uszczelka na skrzydle biernym okna.'
+ ]}],
+  fixes:['Oczyszczenie parapetu','Naprawa odkształconej uszczelki']},
+
+ {slug:'balkon', name:'8. Balkon', defects:[{g:null, i:[
+   'Liczne ślady rdzy na płytkach, prawdopodobnie po cięciu elementów metalowych w pobliżu balkonu.',
+   'Liczne wgniecenia parapetu zewnętrznego na balkonie.',
+   'Uszkodzona tylna krawędź blendy przy balkonie.'
+ ]}],
+  fixes:['Oczyszczenie lub wymiana płytek z rdzą','Naprawa wgnieceń parapetu zewnętrznego','Naprawa uszkodzonej tylnej krawędzi blendy']}
+];
+
+const KEY = 'odbior-checklista-v1';
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){document.getElementById('save-info').textContent='Nie udało się zapisać. Pobierz raport przed zamknięciem strony.';} };
+
+function render() {
+  document.getElementById('rooms').innerHTML = ROOMS.map(r => {
+    const defects = r.defects.map(d =>
+      (d.g ? `<h3>${d.g}</h3>` : '') + `<ul class="defects">${d.i.map(x => `<li>${x}</li>`).join('')}</ul>`
+    ).join('');
+    const note = r.note ? `<div class="note">${r.note}</div>` : '';
+    const fixes = r.fixes.map((t, i) => {
+      const id = `${r.slug}-${i + 1}`;
+      return `<label class="fix"><input type="checkbox" data-id="${id}"><span>${t}</span></label>`;
+    }).join('');
+    const photos = Array.from({length: ({korytarz:4,kuchnia:1,salon:5,'sypialnia-2':2,balkon:2}[r.slug] || 0)}, (_,i)=>i+1).map(n => {
+      const p = `zdjecia/${r.slug}/${String(n).padStart(2, '0')}.jpg`;
+      return `<figure><img src="${p}" alt="${r.name}, zdjęcie ${n}" tabindex="0" role="button" loading="lazy" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none'"><div class="ph">Miejsce na zdjęcie<br><code>${p}</code></div></figure>`;
+    }).join('');
+    const photoBlock = r.noPhotos ? '' : `
+      <h3>Zdjęcia</h3>
+      <div class="photos">${photos}</div>
+`;
+    return `
+    <section class="card" id="${r.slug}">
+      <h2>${r.name}</h2><p class="room-progress" data-room-progress="${r.slug}"></p>
+      <h3>Stwierdzone usterki</h3>
+      ${defects}
+      ${note}
+      <h3>Checklista napraw</h3>
+      <div>${fixes}</div>
+      ${photoBlock}
+    </section>`;
+  }).join('');
+
+  document.querySelectorAll('input[type=checkbox][data-id]').forEach(cb => {
+    cb.checked = !!state[cb.dataset.id];
+  });
+  updateProgress();
+}
+
+function updateProgress() {
+  ROOMS.forEach(r=>{const n=r.fixes.filter((_,i)=>state[`${r.slug}-${i+1}`]).length;document.querySelector(`[data-room-progress="${r.slug}"]`).textContent=r.fixes.length?`${n} z ${r.fixes.length} potwierdzonych napraw`:'Brak osobnych usterek. Puszki włączników opisano w sekcji Korytarz.';});
+  const all = [...document.querySelectorAll('input[type=checkbox][data-id]')];
+  const done = all.filter(cb => cb.checked).length;
+  document.getElementById('count').textContent = `${done} / ${all.length} napraw`;
+  document.getElementById('bar').style.width = all.length ? (done / all.length * 100) + '%' : '0';
+}
+
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.matches('input[type=checkbox][data-id]')) {
+    state[t.dataset.id] = t.checked;
+    save();
+    updateProgress();
+  }
+});
+
+document.getElementById('reset').addEventListener('click', () => {
+  if (!confirm('Wyczyścić wszystkie zaznaczenia w tej przeglądarce?')) return;
+  state = {};
+  save();
+  document.querySelectorAll('input[type=checkbox][data-id]').forEach(cb => cb.checked = false);
+  updateProgress();
+});
+
+render();
+document.querySelector('nav').innerHTML=ROOMS.map(r=>`<a href="#${r.slug}">${r.name.replace(/^\d+\. /,'')}</a>`).join('');
+document.getElementById('filter').onclick=e=>{const on=e.target.getAttribute('aria-pressed')!=='true';e.target.setAttribute('aria-pressed',String(on));document.body.classList.toggle('only-open',on);};
+function openPhoto(img){const d=document.getElementById('photo-dialog');d.querySelector('img').src=img.src;d.querySelector('img').alt=img.alt;d.showModal();}
+document.addEventListener('click',e=>{if(e.target.matches('.photos img'))openPhoto(e.target);});
+document.addEventListener('keydown',e=>{if(e.target.matches('.photos img')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openPhoto(e.target);}});
+document.getElementById('close-photo').onclick=()=>document.getElementById('photo-dialog').close();
+document.getElementById('export').onclick=()=>{const lines=['PONOWNY ODBIÓR MIESZKANIA',new Date().toLocaleString('pl-PL'),'Notatka robocza. Nie zastępuje oficjalnego protokołu odbioru.'];ROOMS.forEach(r=>{lines.push('','## '+r.name,...r.defects.flatMap(d=>d.i),...r.fixes.map((t,i)=>(state[`${r.slug}-${i+1}`]?'[x] ':'[ ] ')+t));});const url=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='odbior-raport.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+</script>
+</body>
+</html>
