@@ -107,11 +107,10 @@ const ROOMS = [
   fixes:['Spasowanie rozdzielnicy elektrycznej','Spasowanie skrzynki teletechnicznej','Wypoziomowanie skrzynki teletechnicznej','Oczyszczenie skrzynki teletechnicznej','Usunięcie pozostałości gipsu i farby','Ustawienie włączników w pionie']},
 
  {slug:'kuchnia', name:'2. Kuchnia', defects:[{g:null, i:[
-   'Pozostałości gipsu lub farby na posadzce, w tym grube placki do usunięcia przed ułożeniem podłogi.',
    'Okno skrzypi.',
    'Brudny parapet.'
  ]}],
-  fixes:['Oczyszczenie posadzki','Regulacja okna i eliminacja skrzypienia','Oczyszczenie parapetu']},
+  fixOffset:1, fixes:['Regulacja okna i eliminacja skrzypienia','Oczyszczenie parapetu']},
 
  {slug:'salon', name:'3. Salon', defects:[{g:null, i:[
    'Zestaw gniazdek elektrycznych zamontowany bez zachowania poziomu. Do skorygowania ustawienie puszek lub osprzętu, tak by ramka była pozioma.',
@@ -164,7 +163,7 @@ function render() {
     ).join('');
     const note = r.note ? `<div class="note">${r.note}</div>` : '';
     const fixes = r.fixes.map((t, i) => {
-      const id = `${r.slug}-${i + 1}`;
+      const id = `${r.slug}-${i + 1 + (r.fixOffset ?? 0)}`;
       return `<label class="fix"><input type="checkbox" data-id="${id}"><span>${t}</span></label>`;
     }).join('');
     const photos = Array.from({length: ({korytarz:4,kuchnia:1,salon:6,'sypialnia-2':2,balkon:2}[r.slug] || 0)}, (_,i)=>i+1).map(n => {
@@ -194,7 +193,7 @@ function render() {
 }
 
 function updateProgress() {
-  ROOMS.forEach(r=>{const n=r.fixes.filter((_,i)=>state[`${r.slug}-${i+1}`]).length;document.querySelector(`[data-room-progress="${r.slug}"]`).textContent=r.fixes.length?`${n} z ${r.fixes.length} potwierdzonych napraw`:'Brak osobnych usterek. Puszki włączników opisano w sekcji Korytarz.';});
+  ROOMS.forEach(r=>{const n=r.fixes.filter((_,i)=>state[`${r.slug}-${i + 1 + (r.fixOffset ?? 0)}`]).length;document.querySelector(`[data-room-progress="${r.slug}"]`).textContent=r.fixes.length?`${n} z ${r.fixes.length} potwierdzonych napraw`:'Brak osobnych usterek. Puszki włączników opisano w sekcji Korytarz.';});
   const all = [...document.querySelectorAll('input[type=checkbox][data-id]')];
   const done = all.filter(cb => cb.checked).length;
   document.getElementById('count').textContent = `${done} / ${all.length} napraw`;
@@ -225,7 +224,7 @@ function openPhoto(img){const d=document.getElementById('photo-dialog');d.queryS
 document.addEventListener('click',e=>{if(e.target.matches('.photos img'))openPhoto(e.target);});
 document.addEventListener('keydown',e=>{if(e.target.matches('.photos img')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openPhoto(e.target);}});
 document.getElementById('close-photo').onclick=()=>document.getElementById('photo-dialog').close();
-document.getElementById('export').onclick=()=>{const lines=['PONOWNY ODBIÓR MIESZKANIA',new Date().toLocaleString('pl-PL')];ROOMS.forEach(r=>{lines.push('','## '+r.name,...r.defects.flatMap(d=>d.i),...r.fixes.map((t,i)=>(state[`${r.slug}-${i+1}`]?'[x] ':'[ ] ')+t));});const url=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='odbior-raport.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+document.getElementById('export').onclick=()=>{const lines=['PONOWNY ODBIÓR MIESZKANIA',new Date().toLocaleString('pl-PL')];ROOMS.forEach(r=>{lines.push('','## '+r.name,...r.defects.flatMap(d=>d.i),...r.fixes.map((t,i)=>(state[`${r.slug}-${i + 1 + (r.fixOffset ?? 0)}`]?'[x] ':'[ ] ')+t));});const url=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='odbior-raport.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
 </script>
 </body>
 </html>
