@@ -167,7 +167,7 @@ function render() {
       const id = `${r.slug}-${i + 1}`;
       return `<label class="fix"><input type="checkbox" data-id="${id}"><span>${t}</span></label>`;
     }).join('');
-    const photos = Array.from({length: ({korytarz:4,kuchnia:1,salon:5,'sypialnia-2':2,balkon:2}[r.slug] || 0)}, (_,i)=>i+1).map(n => {
+    const photos = Array.from({length: ({korytarz:4,kuchnia:1,salon:6,'sypialnia-2':2,balkon:2}[r.slug] || 0)}, (_,i)=>i+1).map(n => {
       const p = `zdjecia/${r.slug}/${String(n).padStart(2, '0')}.jpg`;
       return `<figure><img src="${p}" alt="${r.name}, zdjęcie ${n}" tabindex="0" role="button" loading="lazy" onload="this.nextElementSibling.style.display='none'" onerror="this.style.display='none'"><div class="ph">Miejsce na zdjęcie<br><code>${p}</code></div></figure>`;
     }).join('');
